@@ -1,3 +1,11 @@
+nw-page-editor (2022.09.13-1) unstable; urgency=medium
+
+  * Updated to version 2022.09.13
+  * Bundled NW.js runtime (v0.44.4) - no external dependencies required
+  * Modified launcher script to use bundled NW.js
+
+ -- Mauricio Villegas <mauricio_ville@yahoo.com>  Fri, 02 Jan 2026 16:53:21 -0500
+
 nw-page-editor (1.4-1) UNRELEASED; urgency=low
 
   * Updated versions of canvas libraries.
